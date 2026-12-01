@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "last_success_utc": "2026-11-30T13:17:58Z",
-  "row_count": 16,
+  "last_success_utc": "2026-12-01T13:22:57Z",
+  "row_count": 17,
   "events": {
     "20260724-oracle": {
       "start": "2026-07-24T18:00:00",
@@ -698,6 +698,14 @@
       "hours": "6 P.M. to 10 P.M.",
       "sequence": 0,
       "last_modified": "20261025T131938Z"
+    },
+    "20261210-chase": {
+      "start": "2026-12-10T18:00:00",
+      "end": "2026-12-10T22:00:00",
+      "venue": "Chase",
+      "hours": "6 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261201T132257Z"
     },
     "20261225-chase": {
       "start": "2026-12-25T18:00:00",
