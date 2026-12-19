@@ -107,6 +107,8 @@ def test_unknown_venues_raise(raw):
     ("raw", "expected"),
     [
         ("Noon to 6 P.M.", (12, 18)),
+        ("12 noon to 10 P.M.", (12, 22)),
+        ("Noon to 10 P.M.", (12, 22)),
         ("3 P.M. to 10 P.M.", (15, 22)),
         ("6 P.M. to 10 P.M.", (18, 22)),
         ("  6 p.m.  to 10 p.m. ", (18, 22)),
