@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "last_success_utc": "2026-12-18T13:14:06Z",
-  "row_count": 17,
+  "last_success_utc": "2026-12-19T13:37:50Z",
+  "row_count": 11,
   "events": {
     "20260724-oracle": {
       "start": "2026-07-24T18:00:00",
@@ -707,13 +707,93 @@
       "sequence": 0,
       "last_modified": "20261201T132257Z"
     },
-    "20261225-chase": {
-      "start": "2026-12-25T18:00:00",
-      "end": "2026-12-25T22:00:00",
+    "20261219-chase": {
+      "start": "2026-12-19T12:00:00",
+      "end": "2026-12-19T22:00:00",
+      "venue": "Chase",
+      "hours": "12 noon to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
+    },
+    "20261222-chase": {
+      "start": "2026-12-22T18:00:00",
+      "end": "2026-12-22T22:00:00",
       "venue": "Chase",
       "hours": "6 P.M. to 10 P.M.",
       "sequence": 0,
-      "last_modified": "20260817T132522Z"
+      "last_modified": "20261219T133750Z"
+    },
+    "20261227-chase": {
+      "start": "2026-12-27T15:00:00",
+      "end": "2026-12-27T22:00:00",
+      "venue": "Chase",
+      "hours": "3 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
+    },
+    "20261230-chase": {
+      "start": "2026-12-30T18:00:00",
+      "end": "2026-12-30T22:00:00",
+      "venue": "Chase",
+      "hours": "6 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
+    },
+    "20270102-chase": {
+      "start": "2027-01-02T15:00:00",
+      "end": "2027-01-02T22:00:00",
+      "venue": "Chase",
+      "hours": "3 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
+    },
+    "20270106-chase": {
+      "start": "2027-01-06T18:00:00",
+      "end": "2027-01-06T22:00:00",
+      "venue": "Chase",
+      "hours": "6 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
+    },
+    "20270107-chase": {
+      "start": "2027-01-07T18:00:00",
+      "end": "2027-01-07T22:00:00",
+      "venue": "Chase",
+      "hours": "6 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
+    },
+    "20270109-chase": {
+      "start": "2027-01-09T15:00:00",
+      "end": "2027-01-09T22:00:00",
+      "venue": "Chase",
+      "hours": "3 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
+    },
+    "20270111-chase": {
+      "start": "2027-01-11T18:00:00",
+      "end": "2027-01-11T22:00:00",
+      "venue": "Chase",
+      "hours": "6 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
+    },
+    "20270112-chase": {
+      "start": "2027-01-12T18:00:00",
+      "end": "2027-01-12T22:00:00",
+      "venue": "Chase",
+      "hours": "6 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
+    },
+    "20270113-chase": {
+      "start": "2027-01-13T18:00:00",
+      "end": "2027-01-13T22:00:00",
+      "venue": "Chase",
+      "hours": "6 P.M. to 10 P.M.",
+      "sequence": 0,
+      "last_modified": "20261219T133750Z"
     }
   }
 }
