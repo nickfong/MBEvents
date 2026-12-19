@@ -40,6 +40,8 @@ VENUES = {
 # Deliberately a closed whitelist: a new SFMTA window must be added by hand.
 HOURS_WINDOWS = {
     "noon to 6 p.m.": (12, 18),
+    "noon to 10 p.m.": (12, 22),
+    "12 noon to 10 p.m.": (12, 22),
     "3 p.m. to 10 p.m.": (15, 22),
     "6 p.m. to 10 p.m.": (18, 22),
 }
@@ -48,6 +50,7 @@ HOURS_WINDOWS = {
 # archived event whose state record predates the stored hours text.
 HOURS_TEXT = {
     (12, 18): "Noon to 6 P.M.",
+    (12, 22): "Noon to 10 P.M.",
     (15, 22): "3 P.M. to 10 P.M.",
     (18, 22): "6 P.M. to 10 P.M.",
 }
